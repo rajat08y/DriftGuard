@@ -1,0 +1,315 @@
+{
+  "macro_metrics": {
+    "true_positives": 15,
+    "false_positives": 0,
+    "true_negatives": 15,
+    "false_negatives": 0,
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "total_samples": 30
+  },
+  "detailed_results": [
+    {
+      "text": "DB connection pool leak fixed by introducing a try-finally block around session ...",
+      "actual": "authentic",
+      "entropy": 4.2317,
+      "compression": 1.2273,
+      "ttr": 1.0,
+      "filler_count": 0,
+      "predicted": "authentic",
+      "correct": true
+    },
+    {
+      "text": "hotfix: resolve prod crash caused by null pointer reference in user profile serv...",
+      "actual": "authentic",
+      "entropy": 4.1215,
+      "compression": 1.2523,
+      "ttr": 0.9545,
+      "filler_count": 0,
+      "predicted": "authentic",
+      "correct": true
+    },
+    {
+      "text": "Refactoring components to use state instead of direct ref references. Cleaned up...",
+      "actual": "authentic",
+      "entropy": 4.0008,
+      "compression": 1.2353,
+      "ttr": 1.0,
+      "filler_count": 0,
+      "predicted": "authentic",
+      "correct": true
+    },
+    {
+      "text": "quick hack to bypass the CORS error on localhost: changed webpack devServer head...",
+      "actual": "authentic",
+      "entropy": 4.3626,
+      "compression": 1.125,
+      "ttr": 0.9444,
+      "filler_count": 0,
+      "predicted": "authentic",
+      "correct": true
+    },
+    {
+      "text": "Adding new endpoints to handle batch uploads of user avatars. Resolves ticket #4...",
+      "actual": "authentic",
+      "entropy": 4.3946,
+      "compression": 1.1239,
+      "ttr": 0.95,
+      "filler_count": 0,
+      "predicted": "authentic",
+      "correct": true
+    },
+    {
+      "text": "bumped redis client from 4.1 to 4.3 to patch CVE-2024-1234. No breaking changes ...",
+      "actual": "authentic",
+      "entropy": 4.5802,
+      "compression": 1.0729,
+      "ttr": 0.9444,
+      "filler_count": 0,
+      "predicted": "authentic",
+      "correct": true
+    },
+    {
+      "text": "migrated the search index from Elasticsearch 7 to OpenSearch 2.11. Had to rewrit...",
+      "actual": "authentic",
+      "entropy": 4.3183,
+      "compression": 1.2119,
+      "ttr": 0.9048,
+      "filler_count": 0,
+      "predicted": "authentic",
+      "correct": true
+    },
+    {
+      "text": "Replaced the hand-rolled JWT validation with python-jose. Shaved 40 lines of cod...",
+      "actual": "authentic",
+      "entropy": 4.5876,
+      "compression": 1.1866,
+      "ttr": 0.96,
+      "filler_count": 0,
+      "predicted": "authentic",
+      "correct": true
+    },
+    {
+      "text": "pr #88 broke the CSV export when locale uses comma as decimal separator. Fixed b...",
+      "actual": "authentic",
+      "entropy": 4.5029,
+      "compression": 1.1121,
+      "ttr": 0.913,
+      "filler_count": 0,
+      "predicted": "authentic",
+      "correct": true
+    },
+    {
+      "text": "WIP: experimenting with connection pooling via pgbouncer. Seeing 3x throughput i...",
+      "actual": "authentic",
+      "entropy": 4.2946,
+      "compression": 1.2149,
+      "ttr": 1.0,
+      "filler_count": 0,
+      "predicted": "authentic",
+      "correct": true
+    },
+    {
+      "text": "removed dead feature flag check for dark_mode_v2 \u2014 it shipped 6 months ago and t...",
+      "actual": "authentic",
+      "entropy": 4.2713,
+      "compression": 1.1176,
+      "ttr": 0.9524,
+      "filler_count": 0,
+      "predicted": "authentic",
+      "correct": true
+    },
+    {
+      "text": "Switched CI from GitHub Actions to Buildkite because we kept hitting the 6hr tim...",
+      "actual": "authentic",
+      "entropy": 4.2443,
+      "compression": 1.2124,
+      "ttr": 0.9545,
+      "filler_count": 0,
+      "predicted": "authentic",
+      "correct": true
+    },
+    {
+      "text": "Added rate limiter middleware (token bucket, 100 req/min per IP). Uses Redis for...",
+      "actual": "authentic",
+      "entropy": 4.3521,
+      "compression": 1.1466,
+      "ttr": 1.0,
+      "filler_count": 0,
+      "predicted": "authentic",
+      "correct": true
+    },
+    {
+      "text": "Caught a subtle race condition in the order processing pipeline \u2014 two workers co...",
+      "actual": "authentic",
+      "entropy": 4.3504,
+      "compression": 1.2745,
+      "ttr": 0.9118,
+      "filler_count": 0,
+      "predicted": "authentic",
+      "correct": true
+    },
+    {
+      "text": "perf: lazy-load the analytics SDK so it doesn't block first contentful paint. Mo...",
+      "actual": "authentic",
+      "entropy": 4.3916,
+      "compression": 1.161,
+      "ttr": 1.0,
+      "filler_count": 0,
+      "predicted": "authentic",
+      "correct": true
+    },
+    {
+      "text": "optimize optimize optimize optimize optimize optimize optimize optimize optimize...",
+      "actual": "slop",
+      "entropy": 2.9468,
+      "compression": 12.8095,
+      "ttr": 0.0333,
+      "filler_count": 30,
+      "predicted": "slop",
+      "correct": true
+    },
+    {
+      "text": "Please find the status updates below. We are working to align our core competenc...",
+      "actual": "slop",
+      "entropy": 4.2369,
+      "compression": 1.8571,
+      "ttr": 0.6596,
+      "filler_count": 11,
+      "predicted": "slop",
+      "correct": true
+    },
+    {
+      "text": "Furthermore, it is important to note that we should align our strategies. Conseq...",
+      "actual": "slop",
+      "entropy": 4.2964,
+      "compression": 1.5446,
+      "ttr": 0.7692,
+      "filler_count": 8,
+      "predicted": "slop",
+      "correct": true
+    },
+    {
+      "text": "Delve deep into the paradigm of development. This is a comprehensive solution. I...",
+      "actual": "slop",
+      "entropy": 4.1629,
+      "compression": 1.8162,
+      "ttr": 0.6538,
+      "filler_count": 9,
+      "predicted": "slop",
+      "correct": true
+    },
+    {
+      "text": "In order to streamline our operations and maximize productivity, we have decided...",
+      "actual": "slop",
+      "entropy": 4.1414,
+      "compression": 1.7306,
+      "ttr": 0.8182,
+      "filler_count": 9,
+      "predicted": "slop",
+      "correct": true
+    },
+    {
+      "text": "This pull request introduces a comprehensive solution that leverages cutting-edg...",
+      "actual": "slop",
+      "entropy": 4.2527,
+      "compression": 1.4603,
+      "ttr": 0.9167,
+      "filler_count": 7,
+      "predicted": "slop",
+      "correct": true
+    },
+    {
+      "text": "It is important to note that this change represents a paradigm shift in how we a...",
+      "actual": "slop",
+      "entropy": 4.168,
+      "compression": 1.4749,
+      "ttr": 0.9,
+      "filler_count": 9,
+      "predicted": "slop",
+      "correct": true
+    },
+    {
+      "text": "We are excited to announce that we have implemented a robust and scalable soluti...",
+      "actual": "slop",
+      "entropy": 4.3357,
+      "compression": 1.4626,
+      "ttr": 0.925,
+      "filler_count": 9,
+      "predicted": "slop",
+      "correct": true
+    },
+    {
+      "text": "This update optimizes the codebase. Furthermore, we have streamlined the deploym...",
+      "actual": "slop",
+      "entropy": 4.3297,
+      "compression": 1.4928,
+      "ttr": 0.8537,
+      "filler_count": 9,
+      "predicted": "slop",
+      "correct": true
+    },
+    {
+      "text": "The purpose of this change is to delve into the existing architecture and implem...",
+      "actual": "slop",
+      "entropy": 4.1819,
+      "compression": 1.4574,
+      "ttr": 0.9,
+      "filler_count": 8,
+      "predicted": "slop",
+      "correct": true
+    },
+    {
+      "text": "Updated the documentation to reflect our new comprehensive solution. Furthermore...",
+      "actual": "slop",
+      "entropy": 4.3038,
+      "compression": 1.4057,
+      "ttr": 0.9677,
+      "filler_count": 10,
+      "predicted": "slop",
+      "correct": true
+    },
+    {
+      "text": "This is a game-changing update. We have leveraged cutting-edge technology to bui...",
+      "actual": "slop",
+      "entropy": 4.3163,
+      "compression": 1.4316,
+      "ttr": 0.8611,
+      "filler_count": 8,
+      "predicted": "slop",
+      "correct": true
+    },
+    {
+      "text": "In today's fast-paced environment, it is crucial that we optimize our processes....",
+      "actual": "slop",
+      "entropy": 4.3283,
+      "compression": 1.4433,
+      "ttr": 0.8649,
+      "filler_count": 13,
+      "predicted": "slop",
+      "correct": true
+    },
+    {
+      "text": "This commit delivers a robust, scalable, enterprise-grade solution. It leverages...",
+      "actual": "slop",
+      "entropy": 4.3878,
+      "compression": 1.3789,
+      "ttr": 0.9412,
+      "filler_count": 7,
+      "predicted": "slop",
+      "correct": true
+    },
+    {
+      "text": "We have taken a holistic approach to refactoring the codebase. Consequently, the...",
+      "actual": "slop",
+      "entropy": 4.2241,
+      "compression": 1.4444,
+      "ttr": 0.8205,
+      "filler_count": 8,
+      "predicted": "slop",
+      "correct": true
+    }
+  ]
+}

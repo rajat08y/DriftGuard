@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    body {
+      background-color: #131313;
+      color: #ffffff;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      width: 320px;
+      margin: 0;
+      padding: 16px;
+    }
+    .eyebrow {
+      font-family: monospace;
+      font-size: 9px;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: #3cffd0;
+      margin-bottom: 4px;
+    }
+    h1 {
+      font-size: 24px;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+      margin: 0 0 16px 0;
+      border-bottom: 1px solid #ffffff15;
+      padding-bottom: 8px;
+    }
+    button {
+      width: 100%;
+      background-color: #3cffd0;
+      color: #000000;
+      border: none;
+      border-radius: 20px;
+      font-family: monospace;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      padding: 10px 16px;
+      cursor: pointer;
+      transition: all 180ms ease;
+    }
+    button:hover {
+      background-color: rgba(255, 255, 255, 0.2);
+      color: #ffffff;
+      box-shadow: 0 0 0 1px #c2c2c2;
+    }
+    .status {
+      margin-top: 16px;
+      padding: 12px;
+      border-radius: 12px;
+      font-family: monospace;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-align: center;
+      text-transform: uppercase;
+      border: 1px solid transparent;
+      display: none;
+    }
+    .status-drift {
+      background-color: rgba(82, 0, 255, 0.15);
+      border-color: #5200ff;
+      color: #a06bff;
+    }
+    .status-clean {
+      background-color: rgba(60, 255, 208, 0.1);
+      border-color: #3cffd0;
+      color: #3cffd0;
+    }
+    .metrics {
+      margin-top: 16px;
+      display: none;
+      border: 1px solid #ffffff15;
+      border-radius: 12px;
+      background-color: #1a1a1a;
+      padding: 12px;
+    }
+    .metric-row {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 6px;
+      font-size: 12px;
+    }
+    .metric-row:last-child {
+      margin-bottom: 0;
+    }
+    .metric-label {
+      color: #949494;
+      font-family: monospace;
+      font-size: 10px;
+      text-transform: uppercase;
+    }
+    .metric-val {
+      color: #ffffff;
+      font-weight: 600;
+    }
+    .info {
+      font-size: 11px;
+      color: #8c8c8c;
+      text-align: center;
+      margin-top: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="eyebrow">Zero-Shot Fluff Scraper</div>
+  <h1>DriftGuard</h1>
+  
+  <button id="scan-btn">Scan Current Page</button>
+  
+  <div id="status-div" class="status"></div>
+  
+  <div id="metrics-div" class="metrics">
+    <div class="metric-row">
+      <span class="metric-label">COMPRESSION</span>
+      <span class="metric-val" id="val-comp">-</span>
+    </div>
+    <div class="metric-row">
+      <span class="metric-label">CHAR ENTROPY</span>
+      <span class="metric-val" id="val-entropy">-</span>
+    </div>
+    <div class="metric-row">
+      <span class="metric-label">TYPE-TOKEN</span>
+      <span class="metric-val" id="val-ttr">-</span>
+    </div>
+    <div class="metric-row">
+      <span class="metric-label">AI FILLERS</span>
+      <span class="metric-val" id="val-fillers">-</span>
+    </div>
+  </div>
+
+  <div class="info" id="info-msg">Scrapes innerText and queries local engine.</div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
